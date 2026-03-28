@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" width="260" height="220">
+  <defs>
+    <linearGradient id="gD" x1="0%" y1="0%" x2="55%" y2="100%">
+      <stop offset="0%"   stop-color="#fff5b0"/>
+      <stop offset="18%"  stop-color="#e8c84a"/>
+      <stop offset="40%"  stop-color="#c9a020"/>
+      <stop offset="62%"  stop-color="#f5d060"/>
+      <stop offset="82%"  stop-color="#8b6010"/>
+      <stop offset="100%" stop-color="#c9a84c"/>
+    </linearGradient>
+    <linearGradient id="gM" x1="5%" y1="0%" x2="95%" y2="100%">
+      <stop offset="0%"   stop-color="#ffe97a"/>
+      <stop offset="28%"  stop-color="#d4a017"/>
+      <stop offset="52%"  stop-color="#f0c840"/>
+      <stop offset="78%"  stop-color="#9a7010"/>
+      <stop offset="100%" stop-color="#c9a84c"/>
+    </linearGradient>
+    <filter id="ds">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#2a1800" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- House roof -->
+  <polyline points="28,82 130,18 232,82"
+    fill="none" stroke="#999" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="54,82 130,36 206,82"
+    fill="none" stroke="#999" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- D -->
+  <text x="10" y="196"
+    font-family="Georgia,'Times New Roman',serif"
+    font-size="178" font-weight="bold" font-style="normal"
+    fill="url(#gD)" filter="url(#ds)">D</text>
+
+  <!-- M -->
+  <text x="100" y="188"
+    font-family="Georgia,'Times New Roman',serif"
+    font-size="148" font-weight="bold" font-style="normal"
+    fill="url(#gM)" filter="url(#ds)">M</text>
+</svg>

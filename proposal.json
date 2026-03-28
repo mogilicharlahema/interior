@@ -1,0 +1,227 @@
+{
+  "company": {
+    "name": "DE MAIZON",
+    "tagline": "INTERIORS & CONSTRUCTIONS",
+    "address": "I-D, Ragini Complex, near to AMB Mall, Beside chirec international school, Botanical Garden Rd, Kondapur, Telangana 500084",
+    "website": "www.demaizon.com",
+    "email": "demaizoninteriors@gmail.com",
+    "phone": "+91 63013 95151",
+    "gstin": "36JVOPK8724BIZ7"
+  },
+  "client": {
+    "name": "MR RAHUL GARU",
+    "contact": "+91-9885423932",
+    "flatType": "3 BHK",
+    "location": "NANAKRAMGUDA, HYDERABAD",
+    "date": "03/01/2026"
+  },
+  "sections": [
+    {
+      "slNo": 1,
+      "type": "HALL",
+      "items": [
+        { "description": "TV Unit – Back Panel - Decorative TV back panel with laminate panel", "boxFramePanel": "panel", "size": "88.58 sft", "cost": 42518 },
+        { "description": "TV Unit – Tall Unit - Side full-height tall storage unit", "boxFramePanel": "box", "size": "13.4 sft", "cost": 18760 },
+        { "description": "TV Unit – Profile Glass - Aluminium profile glass shutter (full height)", "boxFramePanel": "Glass", "size": "13.4 sft", "cost": 8700 },
+        { "description": "TV Unit – Base Unit - TV base cabinets with drawers", "boxFramePanel": "box", "size": "12.3 sft", "cost": 17200 },
+        { "description": "Sofa back panel - Decorative sofa back wall paneling with 3D textures/wallpapers", "boxFramePanel": "panel", "size": "106.2 sft", "cost": 40976 },
+        { "description": "Living Partition - Decorative partition", "boxFramePanel": "frame", "size": "34.4 sft", "cost": 32680 }
+      ]
+    },
+    {
+      "slNo": 2,
+      "type": "LIVING",
+      "items": [
+        { "description": "Crockery Unit – Base - Base storage cabinets", "boxFramePanel": "Box", "size": "28.2 sft", "cost": 39480 },
+        { "description": "Crockery Unit – Top cabinets", "boxFramePanel": "Box", "size": "28.2 sft", "cost": 31646 },
+        { "description": "Crockery – Profile Glass - Aluminium profile glass shutters", "boxFramePanel": "Glass", "size": "6 nos", "cost": 10800 },
+        { "description": "Crockery back splash with glass design in the middle", "boxFramePanel": "panel", "size": "18 sft", "cost": 8640 },
+        { "description": "Bulk head curtain provision", "boxFramePanel": "frame", "size": "LS", "cost": 1500 }
+      ]
+    },
+    {
+      "slNo": 3,
+      "type": "VANITY",
+      "items": [
+        { "description": "Base storage cabinets", "boxFramePanel": "box", "size": "9.8 sft", "cost": 13720 },
+        { "description": "Custom design Mirror", "boxFramePanel": "mirror", "size": "4 sft", "cost": 6000 },
+        { "description": "Wall paneling", "boxFramePanel": "panel", "size": "88.9 sft", "cost": 22672 },
+        { "description": "Counter top – Granite", "boxFramePanel": "granite", "size": "7 sft", "cost": 6000 },
+        { "description": "Sink", "boxFramePanel": "ceramic", "size": "1 pc", "cost": 5500 }
+      ]
+    },
+    {
+      "slNo": 4,
+      "type": "M.B.R",
+      "items": [
+        { "description": "Wardrobe – sliding/open doors wardrobe with shelfs and drawers", "boxFramePanel": "box", "size": "70 sft", "cost": 98000 },
+        { "description": "Loft storage", "boxFramePanel": "frame", "size": "24.4 sft", "cost": 23180 },
+        { "description": "Sitout with base storage and top with cushion", "boxFramePanel": "box", "size": "6 sft", "cost": 15400 },
+        { "description": "Basic TV unit with base drawers and side shelfs as required", "boxFramePanel": "Box and panel", "size": "30 sft", "cost": 22000 },
+        { "description": "Dressing unit with base drawers and inbuilt mirror and shelfs", "boxFramePanel": "Box", "size": "21 sft", "cost": 29400 }
+      ]
+    },
+    {
+      "slNo": "4a",
+      "type": "M.B.R WASHROOM",
+      "items": [
+        { "description": "Vanity - base storage cabinets", "boxFramePanel": "box", "size": "7 sft", "cost": 9800 }
+      ]
+    },
+    {
+      "slNo": 5,
+      "type": "BEDROOM 1",
+      "items": [
+        { "description": "Wardrobe – sliding/open doors wardrobe with shelfs and drawers", "boxFramePanel": "box", "size": "68.7 sft", "cost": 96180 },
+        { "description": "Loft storage", "boxFramePanel": "frame", "size": "17.6 sft", "cost": 16720 },
+        { "description": "Dressing unit with base drawers and inbuilt mirror and shelfs", "boxFramePanel": "Box", "size": "14 sft", "cost": 19600 },
+        { "description": "Study unit + book shelf", "boxFramePanel": "Box", "size": "28.5 sft", "cost": 19900 }
+      ]
+    },
+    {
+      "slNo": 6,
+      "type": "BEDROOM 2",
+      "items": [
+        { "description": "Wardrobe – sliding/open doors wardrobe with shelfs and drawers", "boxFramePanel": "Box", "size": "66.7 sft", "cost": 91180 },
+        { "description": "Loft storage", "boxFramePanel": "frame", "size": "17.6 sft", "cost": 16720 },
+        { "description": "Dressing unit with base drawers and inbuilt mirror and shelfs", "boxFramePanel": "Box", "size": "14 sft", "cost": 19600 },
+        { "description": "Foldable study plank setup", "boxFramePanel": "frame", "size": "4 sft", "cost": 3800 }
+      ]
+    },
+    {
+      "slNo": 7,
+      "type": "POOJA",
+      "items": [
+        { "description": "Pooja wall design with cnc panel", "boxFramePanel": "panel", "size": "32 sft", "cost": 26700 },
+        { "description": "Pooja base storage cabinets", "boxFramePanel": "Box", "size": "8 sft", "cost": 18819 },
+        { "description": "Pooja custom design glass door", "boxFramePanel": "Glass", "size": "36.8 sft", "cost": 34960 },
+        { "description": "Counter top – Granite", "boxFramePanel": "Granite", "size": "8 sft", "cost": 4000 }
+      ]
+    },
+    {
+      "slNo": 8,
+      "type": "L-Shape KITCHEN",
+      "items": [
+        { "description": "Kitchen Base Cabinets - Modular base units", "boxFramePanel": "BOX", "size": "51 sft", "cost": 71460 },
+        { "description": "Sink", "boxFramePanel": "steel", "size": "1 pc", "cost": 3000 },
+        { "description": "Tandem Basket - Soft-close tandem basket", "boxFramePanel": "Tandem", "size": "5 nos", "cost": 15000 },
+        { "description": "Water Bottle Pull-out", "boxFramePanel": "Pull out", "size": "1 nos", "cost": 9500 },
+        { "description": "Cutlery + Thali Basket", "boxFramePanel": "baskets", "size": "1 set", "cost": 6000 },
+        { "description": "S-corner/Magic corner", "boxFramePanel": "Pull out", "size": "1 nos", "cost": 24000 },
+        { "description": "Kitchen Mid Cabinets - Wall cabinets", "boxFramePanel": "Box", "size": "44 sft", "cost": 50600 },
+        { "description": "Profile glass shutters for mid Cabinets", "boxFramePanel": "Glass", "size": "6 nos", "cost": 10500 },
+        { "description": "Loft - Overhead loft cabinets", "boxFramePanel": "frame", "size": "42.5 sft", "cost": 35000 },
+        { "description": "Counter top – Granite", "boxFramePanel": "Granite", "size": "34 sft", "cost": 28000 },
+        { "description": "Back splash tiles", "boxFramePanel": "Tiles", "size": "34 sft", "cost": 16400 },
+        { "description": "Storage cabinets for pantry and shutter setups", "boxFramePanel": "box", "size": "48 sft", "cost": 38000 },
+        { "description": "Pantry hardware", "boxFramePanel": "pantry", "size": "1 set", "cost": 24500 },
+        { "description": "Rolling shutter", "boxFramePanel": "Aluminium", "size": "1 set", "cost": 26500 }
+      ]
+    },
+    {
+      "slNo": 9,
+      "type": "SITOUT",
+      "items": [
+        { "description": "Invisible grills for two balcony", "boxFramePanel": "Grills", "size": "365 sft", "cost": 69583 }
+      ]
+    },
+    {
+      "slNo": 10,
+      "type": "PEGION NET",
+      "items": [
+        { "description": "Pegion net for bedroom 2 balcony", "boxFramePanel": "Nylon net", "size": "198 sft", "cost": 9600 }
+      ]
+    },
+    {
+      "slNo": 11,
+      "type": "PAINTING WORK",
+      "items": [
+        { "description": "Painting work for whole flat", "boxFramePanel": "Paint", "size": "LS", "cost": 28000 }
+      ]
+    },
+    {
+      "slNo": 12,
+      "type": "FALSE CEILING",
+      "items": [
+        { "description": "Plain gypsum ceiling – all rooms", "boxFramePanel": "Gypsum", "size": "1042 sft", "cost": 73360 },
+        { "description": "Wooden ceiling at Dining", "boxFramePanel": "wood", "size": "16 sft", "cost": 6400 },
+        { "description": "Balcony Ceiling - PVC ceiling", "boxFramePanel": "Pvc", "size": "151 sft", "cost": 18120 }
+      ]
+    },
+    {
+      "slNo": 13,
+      "type": "Electrical Wiring",
+      "items": [
+        { "description": "Complete 3BHK wiring", "boxFramePanel": "wiring", "size": "LS", "cost": 29000 }
+      ]
+    },
+    {
+      "slNo": 14,
+      "type": "Lighting",
+      "items": [
+        { "description": "False ceiling + woodwork lights (panel, profile and spot lights)", "boxFramePanel": "lights", "size": "LS", "cost": 55000 }
+      ]
+    },
+    {
+      "slNo": 15,
+      "type": "SHOE RACK",
+      "items": [
+        { "description": "Shoe rack", "boxFramePanel": "Box", "size": "19.5 sft", "cost": 22300 }
+      ]
+    },
+    {
+      "slNo": "16",
+      "type": "UTILITY",
+      "items": [
+        { "description": "Utility wash basin", "boxFramePanel": "Ceramic", "size": "1 pc", "cost": 4500 },
+        { "description": "Top cabinets", "boxFramePanel": "box", "size": "5 sft", "cost": 7000 }
+      ]
+    }
+  ],
+  "pricing": {
+    "total": 1554074,
+    "discountPercent": 20,
+    "discountAmount": 310814,
+    "grandTotal": 1243259,
+    "offerLabel": "EXCLISIVE NEW YEAR OFFER FOR LIMITED CUSTOMERS",
+    "offerValidity": "05/01/2026"
+  },
+  "brands": [
+    { "sno": 1, "category": "Plywood", "brand": "Century sainik 710", "specification": "BWP Grade plywood for wet areas, BWR Grade for dry areas" },
+    { "sno": 2, "category": "Laminate", "brand": "Merino / Greenlam / virgo croma", "specification": "1 mm laminate for carcass and shutters" },
+    { "sno": 4, "category": "Hardware", "brand": "Hettich", "specification": "Soft-close hinges, soft-close telescopic channels, Tendems" },
+    { "sno": 5, "category": "Glass", "brand": "Saint-Gobain / Modi / AIS", "specification": "Toughened glass (clear / fluted / frosted) as per design" },
+    { "sno": 6, "category": "Mirror", "brand": "Saint-Gobain / Modi", "specification": "5 - 8 mm mirror with polished edges" },
+    { "sno": 7, "category": "Wallpaper", "brand": "Marshalls / Nilaya / Equivalent", "specification": "Designer wallpaper as per selection" },
+    { "sno": 8, "category": "False Ceiling – Gypsum Board", "brand": "Saint-Gobain", "specification": "12.5 mm gypsum board with GI framework" },
+    { "sno": 9, "category": "Lighting Fixtures", "brand": "Wipro, Crompton / Equivalent", "specification": "LED downlights, profile lights, COB / spot lights" },
+    { "sno": 10, "category": "LED Profile & Strip Lights", "brand": "Wipro / Equivalent", "specification": "Warm white / neutral white LED profiles" },
+    { "sno": 11, "category": "Electrical Wires", "brand": "Polycab / Finolex / Equivalent", "specification": "ISI-certified copper wiring" },
+    { "sno": 12, "category": "Granite / Countertop", "brand": "Pokarna / Local Premium Quarry", "specification": "20 mm thick granite / quartz as approved" },
+    { "sno": 13, "category": "Adhesives & Consumables", "brand": "Fevicol / Dr. Fixit", "specification": "Industry-standard adhesives and waterproofing products" },
+    { "sno": 14, "category": "Work mode", "brand": "Factory finish", "specification": "modular work" }
+  ],
+  "bankDetails": {
+    "accountNumber": "43219373158",
+    "bank": "S.B.I",
+    "branch": "PRAGATHI NAGAR COMFORT CENTER, HYD, TELANGANA",
+    "ifscCode": "SBIN0021831"
+  },
+  "termsAndConditions": [
+    { "title": "Scope of Work", "text": "All works shall be executed strictly as per the approved designs, drawings, specifications, and quotation. Any additional or modified work requested by the client will be treated as extra and charged separately." },
+    { "title": "Material & Brand Specification", "text": "Materials and brands mentioned in the quotation will be used as specified. In case of non-availability, equivalent brands of similar quality." },
+    { "title": "Quotation Validity", "text": "The quotation is valid for 15 days from the date of issue. Prices are based on current market rates.", "highlight": "15 days" },
+    { "title": "Payment Terms", "text": "Payments shall be made as per the agreed stage-wise payment schedule. Delay in payments may result in work stoppage and extension of project timelines." },
+    { "title": "Execution Timeline", "text": "Project timelines are indicative and subject to timely payments, design approvals, site readiness, and material availability." },
+    { "title": "Design Approval", "text": "Once designs, finishes, and materials are approved, any changes will involve additional cost and time implications." },
+    { "title": "Client-Supplied Materials", "text": "Installation of client-supplied items will be done on a best-effort basis. The contractor will not be responsible for quality, warranty, or delays related to such items." },
+    { "title": "Electrical & Plumbing Scope", "text": "The quotation includes only the points and fittings explicitly mentioned. Any additional points or modifications will be charged extra." },
+    { "title": "Site Conditions", "text": "The site must be clear and ready for execution. Delays due to civil issues, seepage, structural changes, or other agency works are not the contractor's responsibility." },
+    { "title": "Damage & Protection", "text": "Reasonable care will be taken during execution; however, the contractor shall not be responsible for damages due to existing site conditions or third-party works." },
+    { "title": "Warranty", "text": "Hardware and accessories are covered under manufacturer warranty only. Workmanship warranty is 12 months from the date of handover, excluding normal wear and tear, misuse, water seepage, and electrical faults.", "highlight": "12 months" },
+    { "title": "Cancellation Clause", "text": "Advance payments are non-refundable once work has commenced or materials are procured." },
+    { "title": "Taxes", "text": "GST and any other applicable taxes shall be charged extra as per prevailing government regulations unless otherwise specified." },
+    { "title": "Force Majeure", "text": "Delays caused due to natural calamities, government restrictions, strikes, pandemics, or unforeseen circumstances shall be treated as force majeure, and timelines will be extended accordingly." },
+    { "title": "Acceptance", "text": "Acceptance of the quotation implies acceptance of all the above terms and conditions." }
+  ]
+}

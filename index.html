@@ -1,0 +1,390 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>De Maizon – Project Proposal</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Times New Roman',Times,serif;background:#c8c8c8;color:#000;}
+
+    /* PAGE */
+    .page{ width:720px; min-height:1123px; margin:20px auto; background:#fff; box-shadow:0 2px 12px rgba(0,0,0,.25); position:relative; display:flex; flex-direction:column; page-break-after:always; }
+
+    /* COVER */
+    .cover{ width:100%; height:1123px; position:relative; overflow:hidden; background:#1a5c38; }    .cover-bg{ position:absolute; bottom:0; left:0; right:0; width:100%; height:75%; object-fit:cover; object-position:center 30%; }
+    .cover-overlay{ position:absolute; inset:0; background:linear-gradient(to bottom,#1a5c38 0%,#1a5c38 22%,rgba(26,92,56,.70) 40%,rgba(26,92,56,.15) 60%,rgba(10,40,20,.35) 100%); }
+    .cover-logo-block{ position:absolute; top:24px; left:24px; z-index:3; }
+    .cover-logo-block img{ width:130px; height:auto; }
+    .cover-lines{ position:absolute; inset:0; z-index:2; pointer-events:none; }
+    .cover-lines::before,.cover-lines::after{ content:''; position:absolute; background:rgba(255,255,255,.80); height:3px; }
+    .cover-lines::before{ width:580px; bottom:190px; right:-30px; transform:rotate(-22deg); transform-origin:right bottom; }
+    .cover-lines::after{ width:460px; bottom:145px; right:-30px; transform:rotate(-22deg); transform-origin:right bottom; }
+    .cover-title{ position:absolute; bottom:50px; right:40px; text-align:right; z-index:3; }
+    .cover-title h1{ color:#fff; font-size:42px; font-weight:900; font-family:'Arial Black',Arial,sans-serif; line-height:1.15; letter-spacing:1px; text-shadow:2px 3px 10px rgba(0,0,0,.6); }
+
+    /* INNER — flex column, full page height, pushes footer to bottom */
+    .inner{ display:flex; flex-direction:column; min-height:1123px; }
+    .page-content{ flex:1; padding:0 44px 0; }
+
+    /* FOOTER — always at bottom */
+    .page-footer{ text-align:center; font-size:10pt; color:#000; padding:14px 44px 18px; border-top:1px solid #ccc; font-family:'Times New Roman',Times,serif; line-height:2; margin-top:auto; }
+
+    /* HEADER */
+    .page-header{ display:flex; align-items:flex-start; padding:22px 44px 0 24px; }
+    .hdr-left{ display:flex; flex-direction:column; align-items:flex-start; min-width:160px; }
+    .hdr-left img.dm-logo{ width:105px; height:auto; display:block; }
+    .hdr-left .dm-lbl{ font-size:9pt; color:#2d5a1b; letter-spacing:1px; margin-top:4px; font-family:'Times New Roman',serif; font-weight:bold; }
+    .hdr-right{ flex:1; display:flex; flex-direction:column; align-items:flex-end; padding-top:6px; }
+    .hdr-right .co-name{ color:#2d5a1b; font-size:22pt; letter-spacing:3px; font-family:'Times New Roman',Times,serif; font-weight:bold; margin-bottom:2px; line-height:1.2; }
+    .hdr-right .co-tagline{ color:#000; font-size:11pt; letter-spacing:6px; font-family:'Times New Roman',Times,serif; margin-bottom:8px; }
+    .hdr-right .co-addr{ font-size:11pt; color:#222; line-height:1.7; text-align:right; font-family:'Times New Roman',Times,serif; }
+    .hdr-divider{ border:none; border-top:2px solid #000; margin:8px 24px 0; }
+
+    /* FOOTER — always at bottom via margin-top:auto */
+    .page-footer .gstin{ color:#2d5a1b; display:block; font-size:10pt; }
+
+    /* TABLE WRAP */
+    .table-wrap{ margin-top:20px; }
+    .table-wrap .quote-table,
+    .table-wrap .brands-table{ margin-top:0; }
+
+    /* QUOTATION BAR */
+    .quotation-bar{
+      position:relative;
+      background:linear-gradient(to bottom,#4a7c3f 0%,#2d5a1b 45%,#3a6b28 100%);
+      color:#fff; text-align:center;
+      font-size:15pt; font-weight:bold; letter-spacing:0px;
+      padding:11px 0; margin:90px 0 0;
+      border:1px solid #2a5018;
+      font-family:'Times New Roman',Times,serif;
+    }
+    .quotation-bar::before{
+      content:''; position:absolute;
+      left:8px; top:50%; transform:translateY(-50%);
+      width:130px; height:32%;
+      border:2px solid #7ec8e3; background:transparent;
+    }
+
+    /* CLIENT DETAILS */
+    .client-section{ padding:14px 0 0; }
+    .client-section h3{
+      color:#2d5a1b; font-size:10.5pt; font-weight:bold;
+      margin-bottom:10px; font-family:'Times New Roman',Times,serif;
+    }
+    .client-row{ display:flex; justify-content:space-between; align-items:flex-start; }
+    .client-details p{
+      font-size:9.5pt; margin-bottom:5px;
+      font-family:'Times New Roman',Times,serif;
+      font-weight:normal; line-height:1.55;
+    }
+    .client-date{
+      font-size:10.5pt; font-weight:bold;
+      color:#2d5a1b; font-family:'Times New Roman',Times,serif;
+    }
+
+    /* QUOTE TABLE */
+    .quote-table{
+      width:100%; margin-top:16px;
+      border-collapse:collapse; font-size:9.5pt;
+      font-family:'Times New Roman',Times,serif; table-layout:fixed;
+    }
+    .quote-table thead tr{ background:linear-gradient(to bottom,#3a6b28 0%,#2d5a1b 100%); color:#fff; }
+    .quote-table thead th{
+      padding:10px 8px; border:1px solid #2a5018;
+      text-align:left; vertical-align:top;
+      word-break:break-word; white-space:normal;
+      font-size:9.5pt; font-weight:bold;
+      font-family:'Times New Roman',Times,serif;
+    }
+    .quote-table tbody td{
+      padding:9px 8px; border:1px solid #ccc;
+      vertical-align:middle; font-size:9.5pt;
+      line-height:1.45; font-family:'Times New Roman',Times,serif;
+    }
+    .quote-table tbody tr:nth-child(even){ background:#f8f8f8; }
+    .type-cell{ font-weight:bold; color:#000; white-space:normal; word-break:break-word; font-size:9.5pt; font-family:'Times New Roman',Times,serif; }
+    .total-row td{ font-weight:bold; font-size:10.5pt; background:#fff!important; padding:9px 8px!important; font-family:'Times New Roman',Times,serif; border:1px solid #ccc; }
+    .discount-row td{ font-size:8.5pt; background:#fff!important; padding:7px 8px!important; font-family:'Times New Roman',Times,serif; border:1px solid #ccc; }
+    .grand-row td{ font-weight:bold; font-size:11pt; background:#fff!important; color:#000!important; padding:9px 8px!important; font-family:'Times New Roman',Times,serif; border:1px solid #ccc; }
+    .note-box{ margin:22px 0 0; border:2px solid #333; padding:11px 18px; font-size:10.5pt; font-weight:bold; font-family:'Times New Roman',Times,serif; display:inline-block; }
+
+    /* BRANDS */
+    .section-title{
+      padding:10px 0 6px; font-size:11pt; font-weight:bold;
+      color:#2d5a1b; text-decoration:underline;
+      font-family:'Times New Roman',Times,serif;
+      margin-top:80px; /* large gap above like reference */
+    }
+    .brands-table{ width:100%; border-collapse:collapse; font-size:10pt; font-family:'Times New Roman',Times,serif; table-layout:fixed; }
+    .brands-table thead tr{ background:linear-gradient(to bottom,#3a6b28,#2d5a1b); color:#fff; }
+    .brands-table thead th{ padding:10px 9px; border:1px solid #2a5018; text-align:center; font-size:10pt; font-weight:bold; font-family:'Times New Roman',Times,serif; }
+    .brands-table tbody td{ padding:9px 9px; border:1px solid #ccc; vertical-align:middle; line-height:1.45; font-family:'Times New Roman',Times,serif; font-size:10pt; }
+    .brands-table tbody tr{ background:#fff; } /* all white, no alternating */
+
+    /* PAYMENT */
+    .payment-section{ display:flex; gap:20px; padding:16px 0 0; align-items:flex-start; }
+    .payment-left{ display:flex; flex-direction:column; align-items:flex-start; }
+    .payment-label{ border:1.5px solid #333; padding:5px 10px; font-weight:bold; font-size:9pt; font-family:'Times New Roman',Times,serif; margin-bottom:8px; display:inline-block; }
+    .qr-img{ width:120px; height:120px; display:block; object-fit:contain; border:1px solid #bbb; border-radius:3px; background:#fff; padding:2px; }
+    .upi-row{ display:flex; gap:4px; margin-top:6px; flex-wrap:wrap; align-items:center; }
+    .upi-badge{ font-size:8pt; padding:2px 6px; border-radius:3px; font-family:'Times New Roman',Times,serif; color:#fff; font-weight:bold; }
+    .payment-icons-text{ margin-top:4px; font-size:8pt; font-family:'Times New Roman',Times,serif; color:#444; }
+    .bank-table{ border-collapse:collapse; font-size:9pt; font-family:'Times New Roman',Times,serif; flex:1; }
+    .bank-table caption{ background:linear-gradient(to bottom,#3a6b28,#2d5a1b); color:#fff; padding:7px; font-weight:bold; font-size:9pt; text-align:center; letter-spacing:1px; font-family:'Times New Roman',Times,serif; }
+    .bank-table td{ border:1px solid #ccc; padding:6px 10px; font-size:9pt; font-family:'Times New Roman',Times,serif; }
+    .bank-table td:first-child{ font-weight:bold; background:#f5f5f5; text-transform:uppercase; font-size:8.5pt; }
+
+    /* T&C */
+    .tnc-section{ padding:20px 0 0; }
+    .tnc-section h3{ font-size:10pt; font-weight:bold; text-decoration:underline; margin-bottom:10px; font-family:'Times New Roman',Times,serif; letter-spacing:1px; }
+    .tnc-section ol{ padding-left:18px; font-size:8.5pt; font-family:'Times New Roman',Times,serif; line-height:1.6; }
+    .tnc-section ol li{ margin-bottom:4px; }
+
+    /* THANK YOU */
+    .thankyou-wrap{
+      display:flex; flex-direction:column;
+      align-items:center; justify-content:center;
+      padding:60px 44px 30px; gap:24px;
+    }
+    .thankyou-wrap h2{
+      font-size:28px; font-weight:400;
+      font-family:'Times New Roman',Times,serif;
+      text-align:center; line-height:1.5; color:#000;
+    }
+    .ty-logo-full{
+      width:160px; height:160px;
+      display:block; object-fit:contain;
+    }
+    .ty-sofa{
+      width:100%; flex:1;
+      object-fit:cover; object-position:center 40%;
+      display:block; min-height:300px;
+    }
+
+    @media print{ body{background:#fff;} .page{margin:0;box-shadow:none;width:210mm;} .cover{height:297mm;} }
+    @page{size:A4;margin:0;}
+  </style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+fetch('proposal.json').then(r=>r.json()).then(render);
+
+const DM_LOGO='dm-logo.svg', DM_LOGO_FULL='dm-logo-full.svg';
+
+function fmt(n){ return Number(n).toLocaleString('en-IN')+'/-'; }
+
+function pageHeader(c){
+  const p=c.address.split(', Botanical Garden');
+  return `<div class="page-header">
+    <div class="hdr-left">
+      <img class="dm-logo" src="${DM_LOGO}" alt="De Maizon Logo"/>
+      <div class="dm-lbl">DE MAIZON</div>
+    </div>
+    <div class="hdr-right">
+      <div class="co-name">${c.name}</div>
+      <div class="co-tagline">I N T E R I O R S &amp; C O N S T R U C T I O N S</div>
+      <div class="co-addr">${p[0]},<br>Botanical Garden${p[1]}</div>
+    </div>
+  </div>
+  <hr class="hdr-divider"/>`;
+}
+
+function pageFooter(c){
+  return `<div class="page-footer">
+    ${c.website} | ${c.email} | ${c.phone}
+    <span class="gstin">GSTIN - ${c.gstin}</span>
+  </div>`;
+}
+
+function tableHead(){
+  return `<thead><tr>
+    <th style="width:40px">SI.NO</th>
+    <th style="width:82px">TYPE OF WORK</th>
+    <th>DESCRIPTION</th>
+    <th style="width:80px">BOX/FRAME /PANEL</th>
+    <th style="width:70px">SIZE(SFT)</th>
+    <th style="width:88px">COST PROJECTION</th>
+  </tr></thead>`;
+}
+
+function renderSections(secs){
+  return secs.map(sec=>sec.items.map((item,i)=>`<tr>
+    ${i===0?`<td rowspan="${sec.items.length}" style="text-align:center;font-weight:bold;vertical-align:top;font-family:'Times New Roman',Times,serif">${sec.slNo ? sec.slNo+'.' : ''}</td>
+             <td rowspan="${sec.items.length}" class="type-cell" style="vertical-align:top">${sec.type||''}</td>`:''}
+    <td>${item.description}</td>
+    <td>${item.boxFramePanel}</td>
+    <td>${item.size}</td>
+    <td>${fmt(item.cost)}</td>
+  </tr>`).join('')).join('');
+}
+
+function innerPage(c,body){
+  return `<div class="page"><div class="inner">
+    ${pageHeader(c)}
+    <div class="page-content">${body}</div>
+    ${pageFooter(c)}
+  </div></div>`;
+}
+
+function render(data){
+  const {company:c,client,sections,pricing,brands,bankDetails,termsAndConditions}=data;
+  let html='';
+
+  /* P1 COVER */
+  html+=`<div class="page"><div class="cover">
+    <img class="cover-bg" src="cover.jpg" alt="Interior"/>
+    <div class="cover-overlay"></div>
+    <div class="cover-logo-block"><img src="${DM_LOGO_FULL}" alt="De Maizon"/></div>
+    <div class="cover-lines"></div>
+    <div class="cover-title"><h1>PROJECT<br>PROPOSAL</h1></div>
+  </div></div>`;
+
+  /* P2 – Hall (first 5 items only) */
+  const hallSection = sections[0];
+  const hallP2 = {...hallSection, items: hallSection.items.slice(0,5)};
+  const hallP3 = {...hallSection, items: hallSection.items.slice(5), slNo: ''};
+
+  html+=innerPage(c,`
+    <div class="quotation-bar">QUOTATION</div>
+    <div class="client-section">
+      <h3>CLIENT DETAILS</h3>
+      <div class="client-row">
+        <div class="client-details">
+          <p><strong>NAME:</strong> ${client.name}</p>
+          <p><strong>CONTACT:</strong> ${client.contact}</p>
+          <p><strong>FLAT TYPE:</strong> ${client.flatType}</p>
+          <p><strong>LOCATION:</strong> ${client.location}</p>
+        </div>
+        <div class="client-date">DATE : ${client.date}</div>
+      </div>
+    </div>
+    <div class="table-wrap"><table class="quote-table">${tableHead()}<tbody>${renderSections([hallP2])}</tbody></table></div>`);
+
+  /* P3 – Living Partition + LIVING + VANITY + MBR first 4 items */
+  const hallContinuation = {
+    ...hallSection, slNo:'', type:'',
+    items: hallSection.items.slice(5)
+  };
+  const mbrSection = sections[3];
+  const mbrP3 = {...mbrSection, items: mbrSection.items.slice(0,4)};
+  const mbrP4 = {...mbrSection, slNo:'', type:'', items: mbrSection.items.slice(4)};
+
+  html+=innerPage(c,`<div class="table-wrap"><table class="quote-table">${tableHead()}<tbody>${renderSections([hallContinuation, sections[1], sections[2], mbrP3])}</tbody></table></div>`);
+
+  /* P4 – MBR last item + MBR Washroom + Bedroom 1 + Bedroom 2 + Pooja */
+  html+=innerPage(c,`<div class="table-wrap"><table class="quote-table">${tableHead()}<tbody>${renderSections([mbrP4, sections[4], sections[5], sections[6], sections[7]])}</tbody></table></div>`);
+
+  /* P5 – Kitchen (8) + Sitout (9) + Pigeon Net (10) */
+  html+=innerPage(c,`<div class="table-wrap"><table class="quote-table">${tableHead()}<tbody>${renderSections(sections.slice(8,11))}</tbody></table></div>`);
+
+  /* P6 – Painting + Ceiling + Electrical + Lighting + Shoe + Utility + Totals */
+  html+=innerPage(c,`
+    <div class="table-wrap"><table class="quote-table">${tableHead()}<tbody>
+      ${renderSections(sections.slice(11))}
+      <tr class="total-row">
+        <td colspan="4"></td>
+        <td style="text-align:right;font-weight:bold;font-family:'Times New Roman',Times,serif">TOTAL :</td>
+        <td style="font-weight:bold;font-family:'Times New Roman',Times,serif">${fmt(pricing.total)}</td>
+      </tr>
+      <tr class="discount-row">
+        <td colspan="3" style="font-size:8pt;font-weight:bold;font-family:'Times New Roman',Times,serif;text-transform:uppercase">${pricing.offerLabel}</td>
+        <td></td>
+        <td style="text-align:right;font-weight:bold;font-family:'Times New Roman',Times,serif">DISCOUNT (${pricing.discountPercent}%) :</td>
+        <td style="font-family:'Times New Roman',Times,serif">${fmt(pricing.discountAmount)}</td>
+      </tr>
+      <tr class="grand-row">
+        <td colspan="4"></td>
+        <td style="text-align:right;font-weight:bold;font-size:12pt;font-family:'Times New Roman',Times,serif">GRAND TOTAL :</td>
+        <td style="font-weight:bold;font-size:12pt;font-family:'Times New Roman',Times,serif">${fmt(pricing.grandTotal)}</td>
+      </tr>
+      <tr><td colspan="6" style="height:22px;border:1px solid #ccc"></td></tr>
+      <tr><td colspan="6" style="height:22px;border:1px solid #ccc"></td></tr>
+    </tbody></table></div>
+    <div class="note-box" style="margin-top:30px;display:inline-block;padding:12px 20px;border:2px solid #333;font-size:11pt;font-weight:bold;font-family:'Times New Roman',Times,serif">
+      NOTE : THIS LIMITED OFFER VALID UPTO ${pricing.offerValidity}
+    </div>`);
+
+  /* P8 Brands — first 11 rows */
+  html+=innerPage(c,`
+    <div class="section-title">BRANDS DETAILS FOR ABOVE QUOTE :</div>
+    <div class="table-wrap" style="margin-top:14px"><table class="brands-table">
+      <thead><tr>
+        <th style="width:38px">S.No</th>
+        <th style="width:170px">Category</th>
+        <th style="width:185px">Brand / Make</th>
+        <th>Specification / Description</th>
+      </tr></thead>
+      <tbody>${brands.slice(0,11).map(b=>`<tr>
+        <td style="text-align:center">${b.sno}</td>
+        <td><strong>${b.category}</strong></td>
+        <td>${b.brand}</td>
+        <td>${b.specification}</td>
+      </tr>`).join('')}</tbody>
+    </table></div>`);
+
+  /* P9 – Last 3 brands + Payment + T&C 1-8 */
+  html+=innerPage(c,`
+    <div class="table-wrap" style="margin-top:14px"><table class="brands-table">
+      <thead><tr>
+        <th style="width:38px">S.No</th>
+        <th style="width:170px">Category</th>
+        <th style="width:185px">Brand / Make</th>
+        <th>Specification / Description</th>
+      </tr></thead>
+      <tbody>${brands.slice(11).map(b=>`<tr>
+        <td style="text-align:center">${b.sno}</td>
+        <td><strong>${b.category}</strong></td>
+        <td>${b.brand}</td>
+        <td>${b.specification}</td>
+      </tr>`).join('')}</tbody>
+    </table></div>
+    <div class="payment-section">
+      <div class="payment-left">
+        <div class="payment-label">PAYMENT MODE:</div>
+        <img class="qr-img" src="qr.png" alt="PhonePe QR" onerror="this.onerror=null;this.src='qr.svg'"/>
+        <div class="upi-row">
+          <span class="upi-badge" style="background:#5f259f">&#9654; PhonePe</span>
+          <span class="upi-badge" style="background:#444">UPI</span>
+          <span class="upi-badge" style="background:#003087">SBI</span>
+        </div>
+        <div class="payment-icons-text">VISA &nbsp; Mastercard &nbsp; RuPay &nbsp; Net Banking</div>
+      </div>
+      <table class="bank-table" style="flex:1">
+        <caption>DE MAIZON BANK DETAILS</caption>
+        <tr><td>ACCOUNT NUMBER</td><td>${bankDetails.accountNumber}</td></tr>
+        <tr><td>BANK</td><td>${bankDetails.bank}</td></tr>
+        <tr><td>BRANCH</td><td>${bankDetails.branch}</td></tr>
+        <tr><td>IFSC CODE</td><td>${bankDetails.ifscCode}</td></tr>
+      </table>
+    </div>
+    <div class="tnc-section">
+      <h3>TERMS &amp; CONDITIONS</h3>
+      <ol>${termsAndConditions.slice(0,8).map(t=>`<li><strong>${t.title}</strong><br>${t.highlight?t.text.replace(t.highlight,`<strong>${t.highlight}</strong>`):t.text}</li>`).join('')}</ol>
+    </div>`);
+
+  /* P10 T&C cont */
+  html+=innerPage(c,`<div class="tnc-section" style="padding-top:24px">
+    <ol start="9">${termsAndConditions.slice(8).map(t=>`<li><strong>${t.title}</strong><br>${t.highlight?t.text.replace(t.highlight,`<strong>${t.highlight}</strong>`):t.text}</li>`).join('')}</ol>
+  </div>`);
+
+  /* P11 Thank You */
+  html+=`<div class="page"><div class="inner">
+    ${pageHeader(c)}
+    <div class="page-content" style="padding-bottom:0;flex:1;display:flex;flex-direction:column;">
+      <div class="thankyou-wrap">
+        <h2>Thankyou for<br>Choosing Us</h2>
+        <img class="ty-logo-full" src="${DM_LOGO_FULL}" alt="De Maizon"/>
+      </div>
+      <img class="ty-sofa"
+        src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=900&q=85"
+        alt="Interior sofa"/>
+    </div>
+  </div></div>`;
+
+  document.getElementById('root').innerHTML=html;
+}
+</script>
+</body>
+</html>
